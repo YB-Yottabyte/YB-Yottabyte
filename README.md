@@ -116,6 +116,5 @@ I build **AI agents and workflow automation** end to end: reliable **backends** 
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=YB-Yottabyte" width="1" height="1" alt="" />
 
 <p align="center"><sub>More projects and details at <a href="https://sairithwik-kukunuri.vercel.app/">sairithwik-kukunuri.vercel.app</a></sub></p>
