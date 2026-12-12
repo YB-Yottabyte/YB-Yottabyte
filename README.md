@@ -37,7 +37,7 @@ I build **AI agents and workflow automation** end to end: reliable **backends** 
 
 <br />
 
-<img src="assets/logos/asu-chs.png" align="left" height="64" alt="ASU College of Health Solutions" />
+<img src="assets/logos/asu-chs.png" align="left" height="46" alt="ASU College of Health Solutions" />
 
 ### ASU College of Health Solutions
 **Research Success Software Developer** &nbsp;—&nbsp; *Aug 2026 – Present*
