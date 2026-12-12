@@ -26,9 +26,7 @@ I build **AI agents and workflow automation** end to end: reliable **backends** 
 
 ## Current work
 
-<img src="assets/logos/asu.png" align="left" height="64" alt="Arizona State University" />
-
-### Winterton Brothers · ASU Capstone (CSE 485 & 486)
+### <img src="assets/logos/asu.png" align="left" height="66" alt="Arizona State University" /> Winterton Brothers · ASU Capstone (CSE 485 & 486)
 **Industry-sponsored capstone project** &nbsp;—&nbsp; *Sep 2026 – Present*
 <br clear="left" />
 
@@ -37,9 +35,7 @@ I build **AI agents and workflow automation** end to end: reliable **backends** 
 
 <br />
 
-<img src="assets/logos/asu-chs.png" align="left" height="46" alt="ASU College of Health Solutions" />
-
-### ASU College of Health Solutions
+### <img src="assets/logos/asu-chs.png" align="left" height="66" alt="ASU College of Health Solutions" /> ASU College of Health Solutions
 **Research Success Software Developer** &nbsp;—&nbsp; *Aug 2026 – Present*
 <br clear="left" />
 
