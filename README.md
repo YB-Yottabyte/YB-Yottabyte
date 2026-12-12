@@ -26,11 +26,15 @@ I build **AI agents and workflow automation** end to end: reliable **backends** 
 
 ## Current work
 
+<img src="assets/logos/asu.png" height="56" alt="Arizona State University" />
+
 ### Winterton Brothers · ASU Capstone (CSE 485 & 486)
 **Industry-sponsored capstone project** &nbsp;—&nbsp; *Sep 2026 – Present*
 
 - Two-semester ASU capstone (CSE 485/486) sponsored by **Winterton Brothers**, where my student team builds software for the company's real workflows.
 - Building reusable workflow components for a **7-stage AI e-commerce product-intake pipeline** in Python, Power Automate, SharePoint, and LLM APIs, cutting estimated manual effort by **30%**.
+
+<img src="assets/logos/asu-chs.png" height="56" alt="ASU College of Health Solutions" />
 
 ### ASU College of Health Solutions
 **Research Success Software Developer** &nbsp;—&nbsp; *Aug 2026 – Present*
