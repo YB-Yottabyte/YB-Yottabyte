@@ -26,10 +26,10 @@ I build **AI agents and workflow automation** end to end: reliable **backends** 
 
 ## Current work
 
-### ASU Capstone · CSE 485 & 486
+### Winterton Brothers · ASU Capstone (CSE 485 & 486)
 **Industry-sponsored capstone project** &nbsp;—&nbsp; *Sep 2026 – Present*
 
-- Part of ASU's two-semester **CSE 485/486 capstone**, where student teams build software for an industry sponsor (Winterton Brothers).
+- Two-semester ASU capstone (CSE 485/486) sponsored by **Winterton Brothers**, where my student team builds software for the company's real workflows.
 - Building reusable workflow components for a **7-stage AI e-commerce product-intake pipeline** in Python, Power Automate, SharePoint, and LLM APIs, cutting estimated manual effort by **30%**.
 
 ### ASU College of Health Solutions
@@ -88,6 +88,7 @@ I build **AI agents and workflow automation** end to end: reliable **backends** 
   <img src="assets/badges/microsoftsharepoint-0078D4.svg" height="26" alt="SharePoint" />
   <img src="assets/badges/powerbi-F2C811.svg" height="26" alt="Power BI" />
   <img src="assets/badges/tableau-E97627.svg" height="26" alt="Tableau" />
+  <img src="assets/badges/alteryx-0078C0.svg" height="26" alt="Alteryx" />
   <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" height="26" alt="Snowflake" />
 </p>
 
@@ -114,5 +115,7 @@ I build **AI agents and workflow automation** end to end: reliable **backends** 
 <sub>Courses: SANS Foundations · Snowflake – The Complete Masterclass · SAP Payables Management · SAP Record to Report</sub>
 
 <br />
+
+<img src="https://komarev.com/ghpvc/?username=YB-Yottabyte" width="1" height="1" alt="" />
 
 <p align="center"><sub>More projects and details at <a href="https://sairithwik-kukunuri.vercel.app/">sairithwik-kukunuri.vercel.app</a></sub></p>
