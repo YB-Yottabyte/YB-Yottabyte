@@ -26,11 +26,11 @@ I build **AI agents and workflow automation** end to end: reliable **backends** 
 
 ## Current work
 
-### Winterton Brothers
-**Software Engineer** · Industry-Sponsored Capstone &nbsp;—&nbsp; *Sep 2026 – Present*
+### ASU Capstone · CSE 485 & 486
+**Industry-sponsored capstone project** &nbsp;—&nbsp; *Sep 2026 – Present*
 
-- Building reusable workflow components for a **7-stage AI e-commerce product-intake pipeline**, cutting estimated manual effort by **30%**.
-- Python, Power Automate, SharePoint, and LLM APIs, with idempotent record creation and validated AI outputs.
+- Part of ASU's two-semester **CSE 485/486 capstone**, where student teams build software for an industry sponsor (Winterton Brothers).
+- Building reusable workflow components for a **7-stage AI e-commerce product-intake pipeline** in Python, Power Automate, SharePoint, and LLM APIs, cutting estimated manual effort by **30%**.
 
 ### ASU College of Health Solutions
 **Research Success Software Developer** &nbsp;—&nbsp; *Aug 2026 – Present*
@@ -79,6 +79,15 @@ I build **AI agents and workflow automation** end to end: reliable **backends** 
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="26" alt="MySQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" height="26" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" height="26" alt="Redis" />
+</p>
+
+<p><sub><b>ENTERPRISE & AUTOMATION</b></sub><br />
+  <img src="assets/badges/oracle-F80000.svg" height="26" alt="Oracle" />
+  <img src="https://img.shields.io/badge/SAP-0FAAFF?style=flat-square&logo=sap&logoColor=white" height="26" alt="SAP" />
+  <img src="assets/badges/powerautomate-0066FF.svg" height="26" alt="Power Automate" />
+  <img src="assets/badges/microsoftsharepoint-0078D4.svg" height="26" alt="SharePoint" />
+  <img src="assets/badges/powerbi-F2C811.svg" height="26" alt="Power BI" />
+  <img src="assets/badges/tableau-E97627.svg" height="26" alt="Tableau" />
   <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" height="26" alt="Snowflake" />
 </p>
 
