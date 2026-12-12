@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://sairithwik-kukunuri.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/rithwik0801"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/rithwik0801"><img src="assets/badges/linkedin-111827.svg" alt="LinkedIn" /></a>
   <a href="mailto:sairithwik0108@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://sairithwik-kukunuri.vercel.app/Sai%20Rithwik%20Kukunuri%20Resume.pdf"><img src="https://img.shields.io/badge/Résumé-111827?style=flat-square&logo=readdotcv&logoColor=white" alt="Résumé" /></a>
 </p>
@@ -23,75 +23,86 @@ Computer Science student at **Arizona State University, Barrett, The Honors Coll
 
 I build **AI agents and workflow automation** end to end: reliable **backends** that do the work, and **frontends** people actually use. I focus on software that is well tested, explains its decisions, and turns messy real-world data into something people can trust.
 
-## Focus areas
-
-| AI & Automation | Frontend | Backend & Data |
-|:--|:--|:--|
-| AI agents with tool calling | React · Next.js · TypeScript | FastAPI · Spring Boot · REST |
-| RAG & LLM applications | Responsive, accessible UI | PostgreSQL · Redis · Keycloak |
-| Power Automate · SharePoint | Dashboards & data visualization | ETL · Snowflake · Power BI |
-| ML & computer vision | Interface design | Docker · GitHub Actions CI/CD |
-
 ## Current work
 
-**Software Engineer, Industry-Sponsored Capstone** — Winterton Brothers &nbsp;<sub>Sep 2026 – Present</sub><br />
-Reusable workflow components for a 7-stage AI e-commerce product-intake pipeline in Python, Power Automate, SharePoint, and LLM APIs, cutting estimated manual effort by 30%.
+### Winterton Brothers
+**Software Engineer** · Industry-Sponsored Capstone &nbsp;—&nbsp; *Sep 2026 – Present*
 
-**Research Success Software Developer** — ASU College of Health Solutions &nbsp;<sub>Aug 2026 – Present</sub><br />
-Building Research 360, which helps the college find funding opportunities and connect researchers across ASU.
+- Building reusable workflow components for a **7-stage AI e-commerce product-intake pipeline**, cutting estimated manual effort by **30%**.
+- Python, Power Automate, SharePoint, and LLM APIs, with idempotent record creation and validated AI outputs.
+
+### ASU College of Health Solutions
+**Research Success Software Developer** &nbsp;—&nbsp; *Aug 2026 – Present*
+
+- Rebuilding **Research 360**, the college's faculty research portal, as a full-stack **Next.js** app that helps faculty find funding and collaborators.
+- Cut repeat-request response time by **96%** (961 ms → 37 ms) and automated data refreshes with Python pipelines on GitHub Actions.
 
 <sub><b>Previously:</b> Undergraduate Research Assistant, ASU Biodesign Institute · Software Engineering TA, CSE 360 · Team Lead, EPICS · Graphic Design Officer, GDSC ASU</sub>
 
-## Selected projects
-
-| Project | Highlights | Stack |
-|:--|:--|:--|
-| [**ERP Ticket Agent**](https://github.com/YB-Yottabyte/erp-ticket-agent-capstone)<br /><sub>AI agent that diagnoses stuck ERP orders and invoices and proves the root cause with verified records.</sub> | 202/202 citations verified<br />0 invented records | Python · LLM tool calling · SQLite |
-| [**Medix**](https://github.com/YB-Yottabyte/Medix)<br /><sub>Answers medical-procedure questions with cited, timestamped video clips; abstains without evidence.</sub> | Right-video accuracy<br />58.6% → 65.5% | FastAPI · Next.js · PostgreSQL · Redis |
-| [**Bourse**](https://github.com/YB-Yottabyte/Bourse)<br /><sub>AI stock-research platform with live market data, news, charts, and semantic search.</sub> | AI finance assistant<br />Live market data | Next.js · TypeScript · FastAPI · Groq |
-| [**Chip Market Insights**](https://github.com/YB-Yottabyte/chip-market-insights)<br /><sub>ETL pipeline and Power BI dashboard for global semiconductor sales and financials.</sub> | 6 chipmakers compared<br />SEC filings pipeline | Python · SQL · Power BI |
-| [**Tally**](https://github.com/YB-Yottabyte/Tally)<br /><sub>Budgeting app with Keycloak-secured REST APIs and exact-precision money handling.</sub> | 60 JUnit tests | Java · Spring Boot · Keycloak · Docker |
-| [**BMD-45 Traffic State Detection**](https://github.com/YB-Yottabyte/bmd45-traffic-state-detection)<br /><sub>Computer vision that detects vehicles and rates traffic density from camera images.</sub> | 4 density states | YOLO · OpenCV · Streamlit |
-
-<p align="right"><sub><a href="https://sairithwik-kukunuri.vercel.app/#projects">All projects on my portfolio →</a></sub></p>
-
 ## Tech stack
 
-<table>
-  <tr>
-    <td width="170"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,java,ts,js,cpp,bash" height="40" alt="Python, Java, TypeScript, JavaScript, C++, Bash" /></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" height="40" alt="React, Next.js, Tailwind CSS, HTML, CSS" /></td>
-  </tr>
-  <tr>
-    <td><b>Backend & Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=fastapi,flask,spring,nodejs,postgres,mysql,mongodb,redis" height="40" alt="FastAPI, Flask, Spring Boot, Node.js, PostgreSQL, MySQL, MongoDB, Redis" /></td>
-  </tr>
-  <tr>
-    <td><b>AI & ML</b></td>
-    <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" height="40" alt="PyTorch, TensorFlow, scikit-learn" /></td>
-  </tr>
-  <tr>
-    <td><b>Cloud & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,azure,docker,git,githubactions,linux" height="40" alt="AWS, Azure, Docker, Git, GitHub Actions, Linux" /></td>
-  </tr>
-</table>
+<p><sub><b>LANGUAGES</b></sub><br />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="26" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="26" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="26" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" height="26" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="26" alt="C++" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" height="26" alt="Bash" />
+</p>
+
+<p><sub><b>AI & AUTOMATION</b></sub><br />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="26" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" height="26" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" height="26" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" height="26" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" height="26" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="26" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="26" alt="NumPy" />
+</p>
+
+<p><sub><b>FRONTEND</b></sub><br />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" height="26" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" height="26" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" height="26" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" height="26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" height="26" alt="CSS" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" height="26" alt="Streamlit" />
+</p>
+
+<p><sub><b>BACKEND & DATA</b></sub><br />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" height="26" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" height="26" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" height="26" alt="Flask" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" height="26" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" height="26" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="26" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" height="26" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" height="26" alt="Redis" />
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" height="26" alt="Snowflake" />
+</p>
+
+<p><sub><b>CLOUD & DEVOPS</b></sub><br />
+  <img src="assets/badges/aws-232F3E.svg" height="26" alt="AWS" />
+  <img src="assets/badges/azure-0078D4.svg" height="26" alt="Azure" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" height="26" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" height="26" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="26" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" height="26" alt="Linux" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" height="26" alt="Vercel" />
+</p>
 
 ## Certifications
 
-| Certification | Status |
-|:--|:--|
-| AWS Certified AI Practitioner | Earned · Sep 2026 |
-| AWS Certified Cloud Practitioner | Earned · Nov 2026 |
-| AWS Certified Machine Learning Engineer – Associate | In progress |
-| AWS Certified Data Engineer – Associate | In progress |
-| Microsoft Certified: Fabric Data Engineer Associate (DP-700) | In progress |
+<p>
+  <a href="https://www.credly.com/badges/4bf5184f-49c2-4a5e-9d07-9e15960cfe5c/public_url"><img src="assets/aws-ai-practitioner.png" height="96" alt="AWS Certified AI Practitioner" title="AWS Certified AI Practitioner · Sep 2026" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/c8f6a8d1-ea87-4129-b6aa-569016e355ab/public_url"><img src="assets/aws-cloud-practitioner.png" height="96" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner · Nov 2026" /></a>
+</p>
 
-<sub><b>Courses:</b> SANS Foundations – Core Knowledge & Practical Skills · Snowflake – The Complete Masterclass · SAP – Payables Management · SAP – Record to Report</sub>
+**AWS Certified AI Practitioner** · **AWS Certified Cloud Practitioner**<br />
+<sub>In progress: AWS Machine Learning Engineer – Associate · AWS Data Engineer – Associate · Microsoft Fabric Data Engineer (DP-700)</sub><br />
+<sub>Courses: SANS Foundations · Snowflake – The Complete Masterclass · SAP Payables Management · SAP Record to Report</sub>
 
 <br />
 
-<p align="center"><sub><a href="https://sairithwik-kukunuri.vercel.app/">sairithwik-kukunuri.vercel.app</a></sub></p>
+<p align="center"><sub>More projects and details at <a href="https://sairithwik-kukunuri.vercel.app/">sairithwik-kukunuri.vercel.app</a></sub></p>
