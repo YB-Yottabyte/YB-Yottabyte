@@ -5,7 +5,8 @@
 <h1 align="center">Sai Rithwik Kukunuri</h1>
 
 <p align="center">
-  <b>AI Automation &nbsp;·&nbsp; Full-Stack Engineering &nbsp;·&nbsp; Computer Science @ ASU Barrett</b>
+  Software engineer building <b>AI agents</b>, <b>workflow automation</b>, and <b>full-stack products</b>.<br />
+  <sub>Computer Science · Arizona State University, Barrett Honors College</sub>
 </p>
 
 <p align="center">
