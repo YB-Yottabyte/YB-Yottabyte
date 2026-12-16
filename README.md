@@ -20,7 +20,7 @@
 
 ## About
 
-Computer Science student at **Arizona State University, Barrett, The Honors College** (Data Science minor, 4.00 GPA), continuing into an **Accelerated M.S. in Robotics & Autonomous Systems (AI)**, expected May 2028.
+Computer Science student at **Arizona State University, Barrett, The Honors College** (Data Science minor, 4.00 GPA), continuing into an **Accelerated M.S. in Computer Science**, expected May 2028.
 
 I build **AI agents and workflow automation** end to end: reliable **backends** that do the work, and **frontends** people actually use. I focus on software that is well tested, explains its decisions, and turns messy real-world data into something people can trust.
 
